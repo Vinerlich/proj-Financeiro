@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestão Financeira</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Gestão Financeira</h1>
+
+        <!-- Formulário de Nova Transação -->
+        <form id="transaction-form">
+            <input type="text" id="description" placeholder="Nome da transação" required>
+            <input type="number" id="amount" placeholder="Valor (R$)" step="0.01" required>
+            <select id="type">
+                <option value="receita">Receita</option>
+                <option value="despesa">Despesa</option>
+            </select>
+            <button type="submit">Adicionar Transação</button>
+        </form>
+
+        <!-- Resumo de Gastos / Saldo -->
+        <section id="balance-summary">
+            <h2>Resumo Financeiro</h2>
+            <p>Saldo Final: <span id="total-balance">R$ 0,00</span></p>
+        </section>
+
+        <!-- Lista de Transações -->
+        <section>
+            <h2>Histórico</h2>
+            <ul id="transaction-list"></ul>
+        </section>
+    </main>
+
+    <!-- Script principal com ES Modules -->
+    <script type="module" src="./js/script.js"></script>
+</body>
+</html>
